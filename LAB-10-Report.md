@@ -46,6 +46,19 @@ Generated code:
 Part 3 required to create an app using the streamlit software and had me request gemini to create a function that accesed the two previous databases and call up any requested range of values and locations
 
 App Link:
+Unfortunaltely in this step I ran into issues resolving code errors that did not allow proper app development
+
+AI prompt:
+"please create an streamlit app that allows the user to upload both databases in the below codes. The app should be able to search for a contaminant in the databases. Once a contaminant has been selected you should be able to define the range of values and dates that you want to show"
+
+Generated code:
+![Screenshot (48)](https://github.com/user-attachments/assets/46e3a2f8-ff2a-47f2-b25f-44884e5e2a12)
+![Screenshot (49)](https://github.com/user-attachments/assets/8054abed-f01c-4c2f-803d-39dab8292272)
+![Screenshot (50)](https://github.com/user-attachments/assets/3182a129-883d-493b-a1fe-07c8bd730d2c)
+![Screenshot (51)](https://github.com/user-attachments/assets/203ce748-65ca-4753-991d-8bcf93242621)
+![Screenshot (52)](https://github.com/user-attachments/assets/6c15dccd-586b-4ec5-bd27-49bb33c08b99)
+
+![Screenshot (53)](https://github.com/user-attachments/assets/f1386442-91c2-4a57-bcb8-5e0d80b6c2ac)
 
 
 ## Conclusion
